@@ -2,6 +2,10 @@
 
 ## h2 with datomic free, with lein repl
 
+need to be user ec2-user
+
+% cd /home/ec2-user/git/db/pseudoace
+
 % lein repl
 
 (require '[datomic.api :as d])
