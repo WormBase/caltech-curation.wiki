@@ -10,7 +10,7 @@
 
 (d/q '[:find ?c :in $ :where [?c :gene/id "WBGene00000001"]] (d/db (d/connect uri)))
 
-#{[936783907539893]}
+- #{[936783907539893]}
 
 ## dynamodb version with datomic pro
 
