@@ -18,6 +18,22 @@ need to be user ec2-user
 
 ## dynamodb version with datomic pro
 
+### lein repl
+
+% cd /home/ec2-user/git/ace-to-datomic/
+
+% lein repl
+
+(require '[datomic.api :as d])
+
+(def uri "datomic:ddb://us-east-1/wormbase/WS252")
+
+(d/q '[:find ?c :in $ :where [?c :gene/id "WBGene00000001"]] (d/db (d/connect uri)))
+
+- #{[936783938416046]}
+
+### rest api
+
 query + args :  q=[:find ?c :in $ :where [?c :gene/id "WBGene00000001"]]&args=[:db/alias "dev/WS252"}]
 
 need to urlencode
